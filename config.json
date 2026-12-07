@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "dprint/check",
+    "synced_tag": "v2.3",
+    "synced_commit": "9cb3a2b17a8e606d37aae341e49df3654933fc23",
+    "archived": false
+  }
+}
